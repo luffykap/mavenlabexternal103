@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     tools {
-        jdk 'JDK'
+        jdk 'jdk'
         maven 'maven'
     }
 
